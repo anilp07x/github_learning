@@ -13,6 +13,7 @@ Um temporizador Pomodoro simples desenvolvido com Bootstrap 5 e JavaScript puro.
 - **Animações**: Círculo animado que diminui com o progresso e barra de progresso
 - **Som**: Beep sonoro quando o tempo acaba
 - **Controles**: Botões para iniciar, pausar e resetar o temporizador
+- **Estatísticas**: Rastreamento de Pomodoros completados, tempo total trabalhado e sessões diárias, com histórico salvo localmente
 
 ## Como Usar
 
@@ -33,6 +34,7 @@ Um temporizador Pomodoro simples desenvolvido com Bootstrap 5 e JavaScript puro.
 ```text
 ├── index.html          # Página principal
 ├── script.js           # Lógica do temporizador
+├── stats.js            # Lógica de estatísticas e persistência
 ├── style/
 │   └── style.css       # Estilos e animações
 └── README.md           # Este arquivo
