@@ -29,7 +29,8 @@
                         <div class="mb-3">
                             <button id="start-btn" class="btn btn-success me-2">Iniciar</button>
                             <button id="pause-btn" class="btn btn-warning me-2" disabled>Pausar</button>
-                            <button id="reset-btn" class="btn btn-danger">Resetar</button>
+                            <button id="reset-btn" class="btn btn-danger me-2">Resetar</button>
+                            <button id="stats-btn" class="btn btn-info" data-bs-toggle="modal" data-bs-target="#statsModal">Estatísticas</button>
                         </div>
                         <div class="progress mb-3">
                             <div id="progress-bar" class="progress-bar" role="progressbar" aria-label="Progresso do temporizador"></div>
@@ -41,6 +42,44 @@
         </div>
     </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="stats.js"></script>
     <script src="script.js"></script>
+
+    <!-- Modal de Estatísticas -->
+    <div class="modal fade" id="statsModal" tabindex="-1" aria-labelledby="statsModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="statsModalLabel">Estatísticas do Pomodoro</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row text-center">
+                        <div class="col-4">
+                            <h3 id="total-pomodoros">0</h3>
+                            <p>Pomodoros Completados</p>
+                        </div>
+                        <div class="col-4">
+                            <h3 id="total-time">0h 0m</h3>
+                            <p>Tempo Total</p>
+                        </div>
+                        <div class="col-4">
+                            <h3 id="daily-sessions">0</h3>
+                            <p>Sessões Hoje</p>
+                        </div>
+                    </div>
+                    <hr>
+                    <h6>Histórico Diário</h6>
+                    <ul id="daily-history" class="list-group">
+                        <!-- Itens serão adicionados dinamicamente -->
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                    <button type="button" class="btn btn-danger" id="reset-stats-btn">Resetar Estatísticas</button>
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
 </html>

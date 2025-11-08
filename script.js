@@ -62,6 +62,7 @@ function startTimer() {
                 clearInterval(timer);
                 isRunning = false;
                 playSound();
+                incrementStats(); // Incrementar estatísticas se for Pomodoro
                 statusText.textContent = 'Tempo esgotado!';
                 startBtn.disabled = false;
                 pauseBtn.disabled = true;
