@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temporizador Pomodoro</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <h1 class="text-center mb-4">Temporizador Pomodoro</h1>
+                <div class="card">
+                    <div class="card-body text-center">
+                        <div class="timer-display mb-4">
+                            <div class="circle">
+                                <div class="inner-circle">
+                                    <div id="time-display" class="time">25:00</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <button id="pomodoro-btn" class="btn btn-outline-primary me-2">Pomodoro</button>
+                            <button id="short-break-btn" class="btn btn-outline-success me-2">Pausa Curta</button>
+                            <button id="long-break-btn" class="btn btn-outline-warning">Pausa Longa</button>
+                        </div>
+                        <div class="mb-3">
+                            <button id="start-btn" class="btn btn-success me-2">Iniciar</button>
+                            <button id="pause-btn" class="btn btn-warning me-2" disabled>Pausar</button>
+                            <button id="reset-btn" class="btn btn-danger">Resetar</button>
+                        </div>
+                        <div class="progress mb-3">
+                            <div id="progress-bar" class="progress-bar" role="progressbar" aria-label="Progresso do temporizador"></div>
+                        </div>
+                        <p id="status" class="text-muted">Pronto para começar</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
